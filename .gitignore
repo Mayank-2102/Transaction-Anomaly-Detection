@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# data
+data/creditcard.csv
+data/*.zip
+
+# generated artifacts (regenerable via `python -m src.train_pipeline`)
+models/*.pt
+models/*.joblib
+figures/*.png
+reports/*.json
+reports/*.csv
+
+# os
+.DS_Store
+Thumbs.db
+
+# keep these reference outputs in the repo (portfolio display)
+!figures/shap_summary_beeswarm.png
+!reports/metrics.json
